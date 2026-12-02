@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>咖啡預訂與訂單管理系統</title>
+    <link rel="stylesheet" href="style.css"> 
+	<!--link：連接外部檔案rel="stylesheet"：告訴瀏覽器這是一份 CSS 樣式表href="style.css"：指定要讀取的 CSS 檔案名稱-->
+</head>
+<body>
+
+    <header>
+        <h1>Coffee Order System</h1>
+        <h2>歡迎來到咖啡預訂系統</h2>
+        <p>選擇你喜歡的咖啡，開始今天的美好時光！</p>
+    </header>
+
+        <main>
+        <!-- 會員註冊、登入與登出區域 -->
+        <section class="member-section">
+            <h2>會員專區</h2>
+
+            <p id="member-status" role="status">尚未登入</p>
+
+            <div id="member-fields">
+                <p>
+                    <label for="member-username">帳號：</label>
+                    <input
+                        type="text"
+                        id="member-username"
+                        autocomplete="username"
+                        minlength="3"
+                        maxlength="50"
+                        placeholder="請輸入帳號">
+                </p>
+
+                <p>
+                    <label for="member-password">密碼：</label>
+                    <input
+                        type="password" 
+                        id="member-password"
+                        autocomplete="current-password"
+                        placeholder="請輸入至少 8 個字元的密碼">
+                </p>
+
+                <button type="button" id="register-button">註冊</button>
+                <button type="button" id="login-button">登入</button>
+            </div>
+
+            <button type="button" id="logout-button" hidden>登出</button>
+
+            <p id="member-result" role="status"></p>
+        </section>
+
+        <h2>咖啡菜單</h2>
+
+        <div class="coffee-menu">
+
+            <div class="coffee-card">
+                <div class="coffee-icon">☕</div>
+                <h3>拿鐵 Latte</h3>
+                <p class="price">NT$120</p>
+                <button onclick="addOrder('拿鐵', 120)">加入訂單</button>
+            </div>
+
+            <div class="coffee-card"> <!--幫元素取一個名稱，方便 CSS 設計樣式-->
+                <div class="coffee-icon">☕</div>
+                <h3>美式咖啡 Americano</h3>
+                <p class="price">NT$90</p>
+                <button onclick="addOrder('美式咖啡', 90)">加入訂單</button>
+            </div>
+
+            <div class="coffee-card">
+                <div class="coffee-icon">☕</div>
+                <h3>卡布奇諾 Cappuccino</h3>
+                <p class="price">NT$130</p>
+                <button onclick="addOrder('卡布奇諾', 130)">加入訂單</button>
+            </div>
+
+        </div>
+
+        <section class="order-section">
+    <h2>我的訂單</h2>
+
+    <div id="order-list">
+        <p>目前尚無訂單。</p>
+    </div>
+
+    <h3>訂單總金額：NT$<span id="total-price">0</span></h3>
+	<button onclick="submitOrder()">送出訂單</button>
+
+	<p id="order-result"></p>
+</section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>

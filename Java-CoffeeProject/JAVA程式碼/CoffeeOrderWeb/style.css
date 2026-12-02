@@ -1,0 +1,129 @@
+
+/* 整個網頁的基本設定 */
+body {
+    margin: 0;
+    font-family: Arial, "Microsoft JhengHei", sans-serif;
+    background-color: #f5efe7;
+    color: #583b2a;
+}
+
+/* 網頁上方標題 */
+header {
+    background-color: #583b2a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header h2 {
+    font-size: 22px;
+}
+
+header p {
+    color: #f5e6d6;
+}
+
+/* 主要內容區 */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* 咖啡商品排列 */
+.coffee-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* 每一張咖啡商品卡片 */
+.coffee-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 咖啡圖示 */
+.coffee-icon {
+    font-size: 48px;
+    background-color: #e8d9c8;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* 咖啡名稱 */
+.coffee-card h3 {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* 咖啡價格 */
+.price {
+    color: #a35d2b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* 加入訂單按鈕 */
+button {
+    background-color: #7b5238; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* 滑鼠移到按鈕上時 */
+button:hover {
+    background-color: #583b2a;
+}
+
+/* 我的訂單區 */
+.order-section {
+    background-color: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 手機或小螢幕排版 */
+@media (max-width: 700px) {
+    .coffee-menu {
+        grid-template-columns: 1fr;
+    }
+}
+/* 店員後台訂單卡片 */
+.admin-order {
+    background-color: #fffaf2;
+    border: 1px solid #d6c2a5;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.admin-order h3 {
+    color: #6f4e37;
+    margin-top: 0;
+}
+
+.admin-order p {
+    margin: 10px 0;
+}
+
+.admin-order strong {
+    display: block;
+    margin-top: 15px;
+    color: #6f4e37;
+}
